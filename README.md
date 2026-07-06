@@ -14,7 +14,7 @@
 
 **A production-quality, modern full-stack e-commerce platform for books — built with the latest web technologies.**
 
-[Live Demo](#) · [Report Bug](https://github.com/YOUR_USERNAME/bookbazaar/issues) · [Request Feature](https://github.com/YOUR_USERNAME/bookbazaar/issues)
+[Live Demo](#) · [Report Bug](https://github.com/rupeshmacbook/bookbazaar/issues) · [Request Feature](https://github.com/rupeshmacbook/bookbazaar/issues)
 
 </div>
 
@@ -173,7 +173,7 @@ Payment     → id, orderId, razorpayOrderId, razorpayPaymentId, amount, status
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/bookbazaar.git
+git clone https://github.com/rupeshmacbook/bookbazaar.git
 cd bookbazaar
 ```
 
